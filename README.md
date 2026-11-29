@@ -4,10 +4,8 @@ I’m a Python backend engineer with 8+ years of experience building APIs and ev
 
 [Portfolio](https://alex-coch.github.io/) · [Resume](https://alex-coch.github.io/resume/) · [Outbox demo](https://github.com/alex-coch/document-events-outbox#quick-start) · [LinkedIn](https://www.linkedin.com/in/alexcoch/)
 
-- Built FastAPI services for catalog and search, implemented Kafka producers and consumers, and used ClickHouse to analyze reading and listening activity.
-- Built a Python pipeline that matches audiobook narration to the written text and deployed the GPU service that runs the model in production.
-- Developed asynchronous APIs for a blockchain compliance platform and integrated external analytics providers to support transaction monitoring and case management.
-- Built document workflows using event sourcing and CQRS. I implemented a transactional outbox to publish events to RabbitMQ and made consumers idempotent so retries could run safely.
+- Built event-driven Python services with Kafka and RabbitMQ, including a transactional outbox and idempotent consumers for document workflows.
+- Built a text–audio alignment pipeline and deployed its GPU inference service to production.
 
 ## Selected case studies
 
